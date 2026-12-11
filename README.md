@@ -2,29 +2,11 @@
 
 
 
-<p align="center">
-
-&#x20; <img src="https://img.shields.io/badge/Python-3.13-blue?logo=python" alt="Python"/>
-
-&#x20; <img src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit" alt="Streamlit"/>
-
-&#x20; <img src="https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb" alt="MongoDB"/>
-
-&#x20; <img src="https://img.shields.io/badge/Redis-Cache-DC382D?logo=redis" alt="Redis"/>
-
-&#x20; <img src="https://img.shields.io/badge/Neo4j-Graph\_DB-008CC1?logo=neo4j" alt="Neo4j"/>
-
-&#x20; <img src="https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker" alt="Docker"/>
-
-</p>
+\\<p align="center">   \\<img src="\[https://img.shields.io/badge/Python-3.13-blue?logo=python](https://img.shields.io/badge/Python-3.13-blue?logo=python)" alt="Python"/>   \\<img src="\[https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit)" alt="Streamlit"/>   \\<img src="\[https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb](https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb)" alt="MongoDB"/>   \\<img src="\[https://img.shields.io/badge/Redis-Cache-DC382D?logo=redis](https://img.shields.io/badge/Redis-Cache-DC382D?logo=redis)" alt="Redis"/>   \\<img src="\[https://img.shields.io/badge/Neo4j-Graph\_DB-008CC1?logo=neo4j](https://img.shields.io/badge/Neo4j-Graph\_DB-008CC1?logo=neo4j)" alt="Neo4j"/>   \\<img src="\[https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker](https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker)" alt="Docker"/> \\</p>
 
 
 
-<p align="center">
-
-&#x20; <strong>A Big Data platform for IoT network traffic analysis and cybersecurity.</strong>
-
-</p>
+\\<p align="center">   \\<strong>A Big Data platform for IoT network traffic analysis and cybersecurity.\\</strong> \\</p>
 
 
 
@@ -44,7 +26,7 @@ Based on the IoT-23 dataset, the platform explores network connections and ident
 
 
 
-It integrates several technologies to provide a complete environment for data processing, storage, graph analysis, machine learning and interactive visualization.
+It integrates several technologies to provide an environment for data processing, storage, graph analysis, machine learning and interactive visualization.
 
 
 
@@ -64,7 +46,7 @@ The main objectives are:
 
 \- Store and manage network traffic data.
 
-\- Use distributed and NoSQL technologies for data management.
+\- Use NoSQL technologies for data management.
 
 \- Represent relationships between devices using graph databases.
 
@@ -78,27 +60,27 @@ The main objectives are:
 
 
 
-| Technology | Purpose |
+| Technology       | Purpose                                  |
 
-|---|---|
+| ---------------- | ---------------------------------------- |
 
-| Python | Data processing and analysis |
+| Python           | Data processing and analysis             |
 
-| Pandas | Data manipulation |
+| Pandas           | Data manipulation                        |
 
-| Streamlit | Interactive dashboard |
+| Streamlit        | Interactive dashboard                    |
 
-| Plotly | Data visualization |
+| Plotly           | Data visualization                       |
 
-| MongoDB | Network traffic document storage |
+| MongoDB          | Network traffic document storage         |
 
-| Redis | Fast access to aggregated statistics |
+| Redis            | Fast access to aggregated statistics     |
 
-| Neo4j | Graph database and relationship analysis |
+| Neo4j            | Graph database and relationship analysis |
 
-| Docker | Containerized infrastructure |
+| Docker           | Containerized infrastructure             |
 
-| Machine Learning | Traffic classification and analysis |
+| Machine Learning | Traffic classification and analysis      |
 
 
 
@@ -138,19 +120,19 @@ The project uses the \*\*IoT-23 dataset\*\*, a collection of network traffic cap
 
 
 
-| Metric | Result |
+| Metric                                  |      Result |
 
-|---|---:|
+| --------------------------------------- | ----------: |
 
-| Total lines scanned or analyzed | 325,309,946 |
+| Total lines scanned or analyzed         | 325,309,946 |
 
-| MongoDB sample documents | 93,114 |
+| MongoDB sample documents                |      93,114 |
 
-| Malicious connections in current sample | 70,348 |
+| Malicious connections in current sample |      70,348 |
 
-| Benign connections in current sample | 22,766 |
+| Benign connections in current sample    |      22,766 |
 
-| Captures represented in current sample | 23 |
+| Captures represented in current sample  |          23 |
 
 
 
@@ -162,15 +144,15 @@ The project uses the \*\*IoT-23 dataset\*\*, a collection of network traffic cap
 
 
 
-| Category | Number of connections |
+| Category  | Number of connections |
 
-|---|---:|
+| --------- | --------------------: |
 
-| Malicious | 70,348 |
+| Malicious |                70,348 |
 
-| Benign | 22,766 |
+| Benign    |                22,766 |
 
-| \*\*Total\*\* | \*\*93,114\*\* |
+| \*\*Total\*\* |            \*\*93,114\*\* |
 
 
 
@@ -179,6 +161,8 @@ The project uses the \*\*IoT-23 dataset\*\*, a collection of network traffic cap
 
 
 \### Data Processing
+
+
 
 \- IoT-23 dataset exploration.
 
@@ -192,6 +176,8 @@ The project uses the \*\*IoT-23 dataset\*\*, a collection of network traffic cap
 
 \### MongoDB
 
+
+
 \- Storage of network traffic documents.
 
 \- Document queries and aggregation.
@@ -201,6 +187,8 @@ The project uses the \*\*IoT-23 dataset\*\*, a collection of network traffic cap
 
 
 \### Redis
+
+
 
 \- Storage of aggregated statistics.
 
@@ -212,6 +200,8 @@ The project uses the \*\*IoT-23 dataset\*\*, a collection of network traffic cap
 
 \### Neo4j
 
+
+
 \- Graph representation of devices.
 
 \- Capture representation.
@@ -222,6 +212,8 @@ The project uses the \*\*IoT-23 dataset\*\*, a collection of network traffic cap
 
 \### Machine Learning
 
+
+
 \- Integration of machine learning models.
 
 \- Network traffic classification.
@@ -231,6 +223,8 @@ The project uses the \*\*IoT-23 dataset\*\*, a collection of network traffic cap
 
 
 \### Streamlit Dashboard
+
+
 
 \- Interactive monitoring interface.
 
@@ -244,71 +238,7 @@ The project uses the \*\*IoT-23 dataset\*\*, a collection of network traffic cap
 
 
 
-\## 7. Dashboard Preview
-
-
-
-\### Main Dashboard
-
-
-
-<p align="center">
-
-&#x20; <img
-
-&#x20;   src="https://github.com/user-attachments/assets/8729d4c1-d78c-4bea-9675-77a46f5c82c3"
-
-&#x20;   alt="IoT-23 Big Data Main Dashboard"
-
-&#x20;   width="100%"
-
-&#x20; />
-
-</p>
-
-
-
-\### MongoDB Analysis
-
-
-
-<p align="center">
-
-&#x20; <img src="figures/mongodb.png" alt="MongoDB Analysis" width="90%"/>
-
-</p>
-
-
-
-\### Redis Statistics
-
-
-
-<p align="center">
-
-&#x20; <img src="figures/redis.png" alt="Redis Statistics" width="90%"/>
-
-</p>
-
-
-
-\### Neo4j Graph
-
-
-
-<p align="center">
-
-&#x20; <img src="figures/neo4j.png" alt="Neo4j Graph Visualization" width="90%"/>
-
-</p>
-
-
-
-\*The additional screenshots can be added to the `figures/` directory when available.\*
-
-
-
-\## 8. Project Structure
+\## 7. Project Structure
 
 
 
@@ -334,41 +264,25 @@ IoT23\_BigData/
 
 ├── dataset/
 
-│
-
 ├── models/
-
-│
 
 ├── reports/
 
-│
-
 ├── figures/
-
-│   ├── architecture.png
-
-│   ├── mongodb.png
-
-│   ├── redis.png
-
-│   └── neo4j.png
-
-│
 
 ├── requirements.txt
 
-├── docker-compose.yml
-
 ├── .gitignore
 
-└── README.md
+├── README.md
+
+└── docker-compose.yml
 
 ```
 
 
 
-\## 9. Installation and Execution
+\## 8. Installation and Execution
 
 
 
@@ -488,7 +402,7 @@ http://localhost:8501
 
 
 
-\## 10. Security and Data Management
+\## 9. Security and Data Management
 
 
 
@@ -504,29 +418,29 @@ http://localhost:8501
 
 
 
-\## 11. Academic Project Information
+\## 10. Academic Project Information
 
 
 
-| Item | Description |
+| Item                 | Description                            |
 
-|---|---|
+| -------------------- | -------------------------------------- |
 
-| Project | IoT-23 Big Data Cybersecurity Platform |
+| Project              | IoT-23 Big Data Cybersecurity Platform |
 
-| Domain | Big Data and Cybersecurity |
+| Domain               | Big Data and Cybersecurity             |
 
-| Dataset | IoT-23 |
+| Dataset              | IoT-23                                 |
 
-| Programming Language | Python |
+| Programming Language | Python                                 |
 
-| Dashboard | Streamlit |
+| Dashboard            | Streamlit                              |
 
-| Databases | MongoDB, Redis and Neo4j |
+| Databases            | MongoDB, Redis and Neo4j               |
 
-| Infrastructure | Docker |
+| Infrastructure       | Docker                                 |
 
-| Analysis | Data Analytics and Machine Learning |
+| Analysis             | Data Analytics and Machine Learning    |
 
 
 
@@ -534,13 +448,15 @@ http://localhost:8501
 
 
 
-<p align="center">
+\\<p align="center">
 
-&#x20; <strong>IoT-23 Big Data Cybersecurity Platform</strong>
+\&#x20; \\<strong>IoT-23 Big Data Cybersecurity Platform\\</strong>
 
-&#x20; <br/>
+\&#x20; \\<br/>
 
-&#x20; Big Data Technologies • IoT Traffic Analysis • Cybersecurity
+\&#x20; Big Data Technologies • IoT Traffic Analysis • Cybersecurity
 
-</p>
+\\</p>
+
+
 
