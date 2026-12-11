@@ -1,18 +1,3 @@
-\# IoT-23 Big Data Cybersecurity Platform
-
-
-
-\\<p align="center">   \\<img src="\[https://img.shields.io/badge/Python-3.13-blue?logo=python](https://img.shields.io/badge/Python-3.13-blue?logo=python)" alt="Python"/>   \\<img src="\[https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit)" alt="Streamlit"/>   \\<img src="\[https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb](https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb)" alt="MongoDB"/>   \\<img src="\[https://img.shields.io/badge/Redis-Cache-DC382D?logo=redis](https://img.shields.io/badge/Redis-Cache-DC382D?logo=redis)" alt="Redis"/>   \\<img src="\[https://img.shields.io/badge/Neo4j-Graph\_DB-008CC1?logo=neo4j](https://img.shields.io/badge/Neo4j-Graph\_DB-008CC1?logo=neo4j)" alt="Neo4j"/>   \\<img src="\[https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker](https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker)" alt="Docker"/> \\</p>
-
-
-
-\\<p align="center">   \\<strong>A Big Data platform for IoT network traffic analysis and cybersecurity.\\</strong> \\</p>
-
-
-
-\---
-
-
 
 \## 1. Project Overview
 
